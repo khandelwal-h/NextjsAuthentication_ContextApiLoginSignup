@@ -1,0 +1,17 @@
+import mongoose from "mongoose";
+
+const connectDB = async () => {
+  try {
+    await mongoose.connect(
+      "mongodb+srv://codesnippet02:B3UfruJVXAJOqIzg@cluster0.1hwrw.mongodb.net/",
+      {
+        dbName: "NextJS_Auth_App",
+      }
+    );
+    console.log("MongoDB Connected Sucessfully");
+  } catch (error) {
+    console.log(error.message);
+  }
+};
+
+export default connectDB;
